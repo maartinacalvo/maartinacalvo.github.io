@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCUS</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="py-8 md:py-12 px-4 antialiased">
+
+    <div class="max-w-[1400px] w-full mx-auto space-y-12">
+
+<header class="relative flex flex-col items-center pb-8 border-b border-yellow-900/30">
+
+    <!-- Menú hamburguesa -->
+    <div class="absolute left-0 top-0">
+        <button id="menu-btn" class="text-[#d4af37] hover:text-yellow-400 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-9 h-9" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+
+        <!-- Menú desplegable -->
+        <div id="menu"
+             class="hidden absolute left-0 mt-4 w-72 bg-[#111111] border border-yellow-900/40 rounded-xl shadow-2xl overflow-hidden z-50">
+
+            <a href="entrevistes.html" class="block px-6 py-4 text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition">
+                Entrevistes
+            </a>
+
+            <a href="experiencia.html" class="block px-6 py-4 text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition">
+                Experiència immersiva
+            </a>
+
+            <a href="teatre-amateur.html" class="block px-6 py-4 text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition">
+                Teatre amateur
+            </a>
+
+            <a href="tots-eren-fills-meus.html" class="block px-6 py-4 text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition">
+                Tots eren fills meus
+            </a>
+
+            <a href="abraxas.html" class="block px-6 py-4 text-[#d4af37] hover:bg-[#d4af37] hover:text-black transition">
+                Grup Abraxas Teatre
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Logo -->
+    <img
+        src="imagenes/novafotologo.png"
+        alt="Sota el Focus"
+        class="w-64 md:w-80 h-auto mt-2"
+    >
+
+    <!-- Tagline -->
+    <p class="text-center text-[#d4af37] uppercase tracking-[0.25em] text-sm md:text-base font-semibold mt-4">
+        UN DOCUMENTAL SOBRE PASSIÓ I ESFORÇ EN ESCENA
+    </p>
+
+</header>
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+});
+
+document.addEventListener("click", (e) => {
+    if (!menu.contains(e.target) && !menuBtn.contains(e.target)) {
+        menu.classList.add("hidden");
+    }
+});
+</script>
+
+        <section id="sobre" class="max-w-5xl mx-auto px-6 py-20">
+
+    <div class="text-center mb-16">
+        <h2 class="text-4xl md:text-5xl font-black text-[#d4af37] uppercase tracking-wide teatro-title">
+            SOBRE EL PROJECTE
+        </h2>
+
+        <div class="w-24 h-1 bg-[#d4af37] mx-auto mt-6 mb-8 rounded-full"></div>
+    </div>
+
+    <!-- Què és -->
+    <div class="bg-[#111111] border border-yellow-900/30 rounded-xl p-8 md:p-10 mb-10">
+        <h3 class="text-2xl font-bold text-[#d4af37] mb-6 uppercase">
+            QUÈ ÉS EL PROJECTE "SOTA EL FOCUS"?
+        </h3>
+
+        <div class="space-y-6 text-gray-300 leading-8 text-lg">
+            <p>
+                <strong class="text-white">Sota el focus</strong> és un projecte multimèdia format per un documental i una pàgina web interactiva que explora la realitat del teatre amateur des de dins.
+            </p>
+
+            <p>
+                A través del seguiment de la companyia <span class="text-[#d4af37] font-semibold">Abraxas Teatre</span> durant els últims assajos i la funció de <em>Tots eren fills meus</em>, el projecte mostra les emocions, els reptes i el compromís de les persones que dediquen el seu temps al teatre de manera amateur.
+            </p>
+
+            <p>
+                Mitjançant testimonis, material audiovisual i continguts interactius, <strong class="text-white">Sota el focus</strong> vol donar visibilitat a una realitat sovint poc coneguda i posar en valor la passió que manté viu el teatre més enllà dels focus i de l’escenari.
+            </p>
+        </div>
+    </div>
+
+    <!-- Per què -->
+    <div class="bg-[#111111] border border-yellow-900/30 rounded-xl p-8 md:p-10 mb-16">
+        <h3 class="text-2xl font-bold text-[#d4af37] mb-6 uppercase">
+            PER QUÈ AQUEST PROJECTE?
+        </h3>
+
+        <div class="space-y-6 text-gray-300 leading-8 text-lg">
+            <p class="text-white font-semibold text-xl">
+                Què impulsa algú a dedicar mesos d’esforç, assajos i compromís a una obra de teatre amateur?
+            </p>
+
+            <p>
+                <strong class="text-white">Sota el focus</strong> neix de la voluntat d’entendre aquesta pregunta i de posar en valor les històries, les dificultats i la passió de totes les persones que fan possible que el teló s’aixequi.
+            </p>
+
+            <p>
+                Més enllà de l’escenari, el projecte reivindica el teatre amateur com un espai de comunitat, aprenentatge i expressió cultural.
+            </p>
+        </div>
+    </div>
+
+    <!-- Equip -->
+    <div class="text-center mb-16">
+        <h3 class="text-3xl font-bold text-[#d4af37] uppercase mb-8">
+            EQUIP DE "SOTA EL FOCUS"
+        </h3>
+
+        <img
+            src="imagenes/equipdefocus.jpeg"
+            alt="Equip de Sota el Focus"
+            class="w-full max-w-4xl mx-auto rounded-xl border border-yellow-900/30 shadow-2xl"
+        >
+    </div>
+
+    <!-- Teaser -->
+<div class="text-center">
+    <h3 class="text-3xl font-bold text-[#d4af37] uppercase mb-8">
+        TEASER
+    </h3>
+
+    <div class="max-w-5xl mx-auto rounded-xl overflow-hidden border border-yellow-900/30 shadow-2xl">
+        <video
+            class="w-full h-auto"
+            controls
+            preload="metadata"
+            poster=""
+        >
+            <source src="videos/teaser-v4.mp4" type="video/mp4">
+            El teu navegador no suporta la reproducció de vídeo.
+        </video>
+    </div>
+</div>
+
+<div class="mt-10 text-center">
+    <a href="https://youtu.be/Nns92b3wxzI?feature=shared"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="inline-block bg-[#d4af37] text-black font-bold uppercase tracking-wider px-8 py-4 rounded-full hover:bg-yellow-400 transition-all duration-300 hover:scale-105 shadow-lg">
+        ▶ Veure el documental complet a YouTube
+    </a>
+</div>
+
+</section>
+
+</body>
+</html>
